@@ -17,6 +17,6 @@
 | T14 | docs/presentacion | Presentación final de 12 minutos | Luis | 260110794-ai | 260110934 | Pendiente | |
 | T15 | docs/portada-repo | README.md de portada | Luis | 260110794-ai | 260110296-coder | Pendiente | |
 | T16 | revision/final | Revisión final y docs/revision-final.md | Luis | 260110794-ai | 260110934 | Pendiente | |
-**URL de la web:**
+**URL de la web: https://260110296-coder.github.io/proyecto-1B/**
 **Responsable de publicación:** Dulce
 **Turnos de la exposición:**
