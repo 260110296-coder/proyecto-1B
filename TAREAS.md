@@ -6,10 +6,10 @@
 | T03 | web/planteamiento | Título, objetivo y problemática en index.html | Dulce | 260110296-coder | 260110934 | Completo | https://github.com/260110296-coder/proyecto-1B/pull/3 |
 | T04 | web/metodologia | Metodología: análisis, programación, pruebas y colaboración | Dulce | 260110296-coder | 260110794-ai | Completo | https://github.com/260110296-coder/proyecto-1B/pull/4 |
 | T05 | web/integrantes | Tabla de integrantes con foto y enlace a página personal | Dulce | 260110296-coder | 260110934 | Completo | https://github.com/260110296-coder/proyecto-1B/pull/5 |
-| T06 | java/problema-1 | Solución Java del problema 1 | Dulce | 260110296-coder | 260110794-ai | Pendiente | Completo | https://github.com/260110296-coder/proyecto-1B/pull/6 |
-| T07 | docs/problema-1 | README del problema 1 | Max | 260110934 | 260110296-coder | Pendiente | |
-| T08 | pruebas/problema-1 | Diez casos de prueba del problema 1 | Max | 260110934 | 260110794-ai | Pendiente | |
-| T09 | java/problema-2 | Solución Java del problema 2 | Max | 260110934 | 260110296-coder | Pendiente | |
+| T06 | java/problema-1 | Solución Java del problema 1 | Dulce | 260110296-coder | 260110794-ai | Completo | https://github.com/260110296-coder/proyecto-1B/pull/6 |
+| T07 | docs/problema-1 | README del problema 1 | Max | 260110934 | 260110296-coder | Completo | https://github.com/260110296-coder/proyecto-1B/pull/7 |
+| T08 | pruebas/problema-1 | Diez casos de prueba del problema 1 | Max | 260110934 | 260110794-ai | Completo | https://github.com/260110296-coder/proyecto-1B/pull/8 |
+| T09 | java/problema-2 | Solución Java del problema 2 | Max | 260110934 | 260110296-coder | Completo | https://github.com/260110296-coder/proyecto-1B/pull/9 |
 | T10 | docs/problema-2 | README del problema 2 | Max | 260110934 | 260110794-ai | Pendiente | |
 | T11 | pruebas/problema-2 | Diez casos de prueba del problema 2 | Max | 260110934 | 260110296-coder | Pendiente | |
 | T12 | web/resultados | Análisis de resultados y conclusión | Luis | 260110794-ai | 260110934 | Pendiente | |
