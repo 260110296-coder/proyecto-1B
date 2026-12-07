@@ -5,7 +5,7 @@
 | T01 | organizacion/asignaciones | Crear TAREAS.md, acordar responsables y revisores, incorporar la guía en docs/ | Dulce | 260110296-coder | 260110934 | Integrada | #1 |
 | T02 | estructura/base | Crear la base de archivos, .gitignore e index.html mínimo | Dulce | 260110296-coder | 260110794-ai | Integrada | #2 |
 | T03 | web/planteamiento | Título, objetivo y problemática en index.html | Dulce | 260110296-coder | 260110934 | Integrada | #3 |
-| T04 | web/metodologia | Metodología: análisis, programación, pruebas y colaboración | Dulce | 260110296-coder | 260110794-ai | Integrada | #4, #6 |
+| T04 | web/metodologia | Metodología: análisis, programación, pruebas y colaboración | Dulce | 260110296-coder | 260110296-coder (#4); 260110934 (#6) | Integrada | #4, #6 |
 | T05 | web/integrantes | Tabla de integrantes con foto y enlace a página personal | Dulce | 260110296-coder | 260110934 | Integrada | #5 |
 | T06 | java/problema-1 | Solución Java del problema 1 | Dulce | 260110296-coder | 260110794-ai | Pendiente | |
 | T07 | docs/problema-1 | README del problema 1 | Max | 260110934 | 260110296-coder | Pendiente | |
@@ -27,6 +27,4 @@
 
 **Observaciones:**
 
-- La T12 pasa de Luis a Dulce para equilibrar la carga de trabajo: Dulce 7 tareas, Max 5 y Luis 4.
-- La primera versión de la metodología (PR #4) la envió Max. El ajuste al método de las 6D (PR #6) lo hizo Dulce por petición del profesor.
-- Por petición del profesor, cada archivo .gitkeep se borra en la tarea que llena su carpeta, y la presentación se entrega en presentacion/.
+- Los PR #1, #2, #3, #5 y #6 los revisó Max; el #3 también lo revisó Luis. El PR #4, enviado por Max, lo revisó Dulce, por lo que no es una autorrevisión. A partir de la T06 las revisiones se reparten entre los tres según la columna Revisor.
