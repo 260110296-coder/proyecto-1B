@@ -1,7 +1,7 @@
 # Registro de tareas
 | ID | Rama | Tarea | Responsable | Usuario GitHub | Revisor | Estado | PR |
 |----|------|-------|-------------|----------------|---------|--------|----|
-| T01 | organizacion/asignaciones | Crear TAREAS.md, acordar responsables y revisores, incorporar la guía en docs/ | Dulce | 260110296-coder | 260110934 | En revisión | #1 |
+| T01 | organizacion/asignaciones | Crear TAREAS.md, acordar responsables y revisores, incorporar la guía en docs/ | Dulce | 260110296-coder | 260110934 | En revisión | https://github.com/260110296-coder/proyecto-1B/pull/1 |
 | T02 | estructura/base | Crear la base de archivos, .gitignore e index.html mínimo | Dulce | 260110296-coder | 260110794-ai | Pendiente | |
 | T03 | web/planteamiento | Título, objetivo y problemática en index.html | Dulce | 260110296-coder | 260110934 | Pendiente | |
 | T04 | web/metodologia | Metodología: análisis, programación, pruebas y colaboración | Dulce | 260110296-coder | 260110794-ai | Pendiente | |
