@@ -41,7 +41,7 @@ Documentar y presentar el proceso de análisis, desarrollo y comprobación de do
 
 ## Presentación
 
-[Consultar presentación final](presentacion/presentacion.pdf)
+[Consultar presentación final](presentacion-final.pdf)
 
 ## Registro de tareas
 
