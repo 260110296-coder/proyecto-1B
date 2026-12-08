@@ -12,12 +12,12 @@
 | T09 | java/problema-2 | Solución Java del problema 2 | Max | 260110934 | 260110296-coder | Completo | https://github.com/260110296-coder/proyecto-1B/pull/9 |
 | T10 | docs/problema-2 | README del problema 2 | Max | 260110934 | 260110794-ai | Completo | https://github.com/260110296-coder/proyecto-1B/pull/10 |
 | T11 | pruebas/problema-2 | Diez casos de prueba del problema 2 | Max | 260110934 | 260110296-coder | Completo | https://github.com/260110296-coder/proyecto-1B/pull/11 |
-| T12 | web/resultados | Análisis de resultados y conclusión | Luis | 260110794-ai | 260110934 | Completo | https://github.com/260110296-coder/proyecto-1B/pull/12 |
-| T13 | web/estilos | css/estilos.css y revisión de enlaces e imágenes | Luis | 260110794-ai | 260110296-coder | Pendiente | |
-| T14 | docs/presentacion | Presentación final de 12 minutos | Luis | 260110794-ai | 260110934 | Pendiente | |
-| T15 | docs/portada-repo | README.md de portada | Luis | 260110794-ai | 260110296-coder | Pendiente | |
-| T16 | revision/final | Revisión final y docs/revision-final.md | Luis | 260110794-ai | 260110934 | Pendiente | |
+| T12 | web/resultados | Análisis de resultados y conclusión | Dulce | 260110296-coder | 260110934 | Completo | https://github.com/260110296-coder/proyecto-1B/pull/12 |
+| T13 | web/estilos | css/estilos.css y revisión de enlaces e imágenes | Dulce | 260110296-coder | 260110934 | Completo | |
+| T14 | docs/presentacion | Presentación final de 12 minutos | Dulce | 260110296-coder | 260110934 | Completo | |
+| T15 | docs/portada-repo | README.md de portada | Max | 260110934| 260110296-coder | Completo | |
+| T16 | revision/final | Revisión final y docs/revision-final.md | Max | 260110934 | 260110296-coder | Completo | |
 **URL de la web: https://260110296-coder.github.io/proyecto-1B/**
 **Responsable de publicación:** Dulce
 **Turnos de la exposición:**
-| T14 | docs/presentacion | Presentacion final de 12 minutoa | Dulce | 260110296 | Completo | https://github.com/260110296-coder/proyecto.1B/pull/18 |
+| T14 | docs/presentacion | Presentacion final de 12 minutos | Dulce | 260110296 | Completo | https://github.com/260110296-coder/proyecto.1B/pull/18 |
