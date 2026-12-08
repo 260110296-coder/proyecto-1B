@@ -1,0 +1,441 @@
+
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #263449;
+    line-height: 1.7;
+    padding: 30px 6%;
+}
+
+/* ENCABEZADO */
+body > h1 {
+    background: linear-gradient(135deg, #102a43, #176b87);
+    color: white;
+    text-align: center;
+    padding: 55px 25px;
+    border-radius: 18px;
+    font-size: clamp(24px, 4vw, 38px);
+    line-height: 1.4;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 25px rgba(16, 42, 67, 0.18);
+    margin-bottom: 35px;
+}
+
+/* SECCIONES */
+section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 28px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(31, 52, 73, 0.07);
+    border-left: 5px solid #168aad;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    color: #123b5d;
+    font-size: 27px;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #dbeafe;
+}
+
+section h3 {
+    color: #176b87;
+    font-size: 20px;
+    margin: 24px 0 10px;
+}
+
+section h4 {
+    color: #334e68;
+    font-size: 17px;
+    margin: 18px 0 8px;
+}
+
+section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* ENLACES */
+a {
+    color: #087eaa;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #123b5d;
+    text-decoration: underline;
+}
+
+/* TABLA DE INTEGRANTES */
+.tabla-integrantes {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 22px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+    text-align: center;
+}
+
+thead {
+    background-color: #123b5d;
+    color: white;
+}
+
+th, td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #dce5ed;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f7fb;
+}
+
+tbody tr:hover {
+    background-color: #e2f2f8;
+}
+
+/* FOTOGRAFÍAS */
+.tabla-integrantes img {
+    width: 105px;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #dbeafe;
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    body > h1 {
+        padding: 35px 15px;
+        font-size: 24px;cat > css/estilos.css <<'EOF'
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #263449;
+    line-height: 1.7;
+    padding: 30px 6%;
+}
+
+/* ENCABEZADO */
+body > h1 {
+    background: linear-gradient(135deg, #102a43, #176b87);
+    color: white;
+    text-align: center;
+    padding: 55px 25px;
+    border-radius: 18px;
+    font-size: clamp(24px, 4vw, 38px);
+    line-height: 1.4;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 25px rgba(16, 42, 67, 0.18);
+    margin-bottom: 35px;
+}
+
+/* SECCIONES */
+section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 28px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(31, 52, 73, 0.07);
+    border-left: 5px solid #168aad;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    color: #123b5d;
+    font-size: 27px;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #dbeafe;
+}
+
+section h3 {
+    color: #176b87;
+    font-size: 20px;
+    margin: 24px 0 10px;
+}
+
+section h4 {
+    color: #334e68;
+    font-size: 17px;
+    margin: 18px 0 8px;
+}
+
+section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* ENLACES */
+a {
+    color: #087eaa;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #123b5d;
+    text-decoration: underline;
+}
+
+/* TABLA DE INTEGRANTES */
+.tabla-integrantes {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 22px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+    text-align: center;
+}
+
+thead {
+    background-color: #123b5d;
+    color: white;
+}
+
+th, td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #dce5ed;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f7fb;
+}
+
+tbody tr:hover {
+    background-color: #e2f2f8;
+}
+
+/* FOTOGRAFÍAS */
+.tabla-integrantes img {
+    width: 105px;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #dbeafe;
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    body > h1 {
+        padding: 35px 15px;
+        font-size: 24px;
+    }cat > css/estilos.css <<'EOF'
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #263449;
+    line-height: 1.7;
+    padding: 30px 6%;
+}
+
+/* ENCABEZADO */
+body > h1 {
+    background: linear-gradient(135deg, #102a43, #176b87);
+    color: white;
+    text-align: center;
+    padding: 55px 25px;
+    border-radius: 18px;
+    font-size: clamp(24px, 4vw, 38px);
+    line-height: 1.4;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 25px rgba(16, 42, 67, 0.18);
+    margin-bottom: 35px;
+}
+
+/* SECCIONES */
+section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 28px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(31, 52, 73, 0.07);
+    border-left: 5px solid #168aad;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    color: #123b5d;
+    font-size: 27px;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #dbeafe;
+}
+
+section h3 {
+    color: #176b87;
+    font-size: 20px;
+    margin: 24px 0 10px;
+}
+
+section h4 {
+    color: #334e68;
+    font-size: 17px;
+    margin: 18px 0 8px;
+}
+
+section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* ENLACES */
+a {
+    color: #087eaa;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #123b5d;
+    text-decoration: underline;
+}
+
+/* TABLA DE INTEGRANTES */
+.tabla-integrantes {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 22px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+    text-align: center;
+}
+
+thead {
+    background-color: #123b5d;
+    color: white;
+}
+
+th, td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #dce5ed;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f7fb;
+}
+
+tbody tr:hover {
+    background-color: #e2f2f8;
+}
+
+/* FOTOGRAFÍAS */
+.tabla-integrantes img {
+    width: 105px;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #dbeafe;
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    body > h1 {
+        padding: 35px 15px;
+        font-size: 24px;
+    }
+
+    section {
+        padding: 22px 18px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    section p {
+        text-align: left;
+    }
+}
+
+
+    section {
+        padding: 22px 18px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    section p {
+        text-align: left;
+    }
+}
+
+    }
+
+    section {
+        padding: 22px 18px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    section p {
+        text-align: left;
+    }
+}
