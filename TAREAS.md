@@ -20,3 +20,4 @@
 **URL de la web: https://260110296-coder.github.io/proyecto-1B/**
 **Responsable de publicación:** Dulce
 **Turnos de la exposición:**
+| T14 | docs/presentacion | Presentacion final de 12 minutoa | Dulce | 260110296 | Completo | https://github.com/260110296-coder/proyecto.1B/pull/18 |
